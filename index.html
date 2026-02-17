@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(135deg,#9df7b0,#fef9c3);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      margin:0;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      width:350px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    button{
+      width:100%;
+      padding:10px;
+      margin-top:10px;
+      background:#22c55e;
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+    }
+
+    #result{
+      margin-top:15px;
+      text-align:center;
+      font-weight:bold;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Sign Up</h2>
+
+    <p>Registration done?</p>
+    <label><input type="radio" name="reg" value="yes"> Yes</label>
+    <label><input type="radio" name="reg" value="no"> No</label>
+
+    <p>Medical clearance?</p>
+    <label><input type="radio" name="med" value="yes"> Yes</label>
+    <label><input type="radio" name="med" value="no"> No</label>
+
+    <p>Grade</p>
+    <select id="grade">
+      <option value="">Select</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+
+    <p>Section</p>
+    <select id="section">
+      <option value="">Select</option>
+      <option value="Jade">Jade</option>
+      <option value="Ruby">Ruby</option>
+      <option value="Emerald">Emerald</option>
+      <option value="Sapphire">Sapphire</option>
+      <option value="Topaz">Topaz</option>
+    </select>
+
+    <button py-click="check_status">Submit</button>
+
+    <div id="result"></div>
+  </div>
+
+ <script type="py" src="SW2.py"></script>
+</html>
+ </body>
